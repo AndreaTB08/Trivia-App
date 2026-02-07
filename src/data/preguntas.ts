@@ -10,7 +10,7 @@ export type Pregunta = {
 export const Pregunas: Pregunta[] = [
   {
     idPregunas: "1",
-    DescripcionPregunta: "La sangre transporta oxígeno en el cuerpo humano",
+    DescripcionPregunta: "Los humanos tienen 206 huesos en el cuerpo",
     opcionRespuesta1: true,
     opcionRespuesta2: false,
     respuestaCorrecta: true,
@@ -18,10 +18,10 @@ export const Pregunas: Pregunta[] = [
   },
   {
     idPregunas: "2",
-    DescripcionPregunta: "El corazón humano tiene cuatro cavidades",
+    DescripcionPregunta: "La Luna es un planeta",
     opcionRespuesta1: true,
     opcionRespuesta2: false,
-    respuestaCorrecta: true,
+    respuestaCorrecta: false,
     puntajePregunta: 1
   },
   {
@@ -41,7 +41,8 @@ export const Pregunas: Pregunta[] = [
     puntajePregunta: 1
   },
   {
-    idPregunas: "5",
+
+ idPregunas: "5",
     DescripcionPregunta: "CSS permite aplicar estilos a una página web",
     opcionRespuesta1: true,
     opcionRespuesta2: false,
